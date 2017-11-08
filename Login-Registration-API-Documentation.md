@@ -29,6 +29,9 @@ _{
 "message" : "User logged in" 
 }_
 
+
+# Registration API
+
 ## **URL: /registerUser**
 * **Description**: Register user if username not taken._
 * **Method**: _POST_
