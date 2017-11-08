@@ -4,4 +4,4 @@
 
 * **Login:** Registered users can login to the service with their credentials used during registration.
 
-* **One-to-one user chat:** Registered users can use one-one chat with their messages storage in MongoDB using mlab as Database-as-a-Service platform.
+* **One-to-one user chat:** Registered users can use one-one chat but their messages are not saved for future usage.
