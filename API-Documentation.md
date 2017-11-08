@@ -7,7 +7,7 @@
 
 # 1. Login API
 
-**## * _URL: /usernameCheck_**
+## **URL: /usernameCheck**
 * _Description: To check if username is already taken or not._
 * _Method: POST_
 * _URL Params: None_
