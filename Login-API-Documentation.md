@@ -5,7 +5,7 @@
 * 412 - Precondition Failed.
 
 
-# 1. Login API
+# Login API
 
 ## **URL: /usernameCheck**
 * **Description**: _To check if username is already taken or not._
