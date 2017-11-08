@@ -1,7 +1,8 @@
-Welcome to the WhatsUpClone wiki!
+## WhatsUpClone
 
-## Sprint 2: 
-1) Group chat
-2) Search functionality for users
-3) Split users based on availability into online or offline.
+A clone of the Whatsapp messenger developed using NodeJS, Angular and MongoDB. 
+
+Please refer to README.md for instructions on how to use this application. 
+
+
 
