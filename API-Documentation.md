@@ -5,12 +5,12 @@
 * 412 - Precondition Failed.
 
 
-Login API
+# 1. Login API
 
-+ URL: /usernameCheck
-+ Description: To check if username is already taken or not.
-Method: POST
-URL Params: None
-Data Params: username 
-Sample request body: { "username" : "Dimpu" }
-Sample response body: {"error" : "true"}
+_URL: /usernameCheck_
+_Description: To check if username is already taken or not._
+_Method: POST_
+_URL Params: None_
+_Data Params: username _
+_Sample request body: { "username" : "Dimpu" }_
+_Sample response body: {"error" : "true"}_
