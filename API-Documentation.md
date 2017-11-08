@@ -7,10 +7,10 @@
 
 Login API
 
-> URL: /usernameCheck
-> Description: To check if username is already taken or not.
-> Method: POST
-> URL Params: None
-> Data Params: username 
-> Sample request body: { "username" : "Dimpu" }
-> Sample response body: {"error" : "true"}
++ URL: /usernameCheck
++ Description: To check if username is already taken or not.
+Method: POST
+URL Params: None
+Data Params: username 
+Sample request body: { "username" : "Dimpu" }
+Sample response body: {"error" : "true"}
