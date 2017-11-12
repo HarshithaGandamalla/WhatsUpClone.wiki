@@ -1,5 +1,12 @@
+# Groups API
+### Endpoint
+To register new group into the database.
+<pre>
+/registerGroup
+</pre>
+
 ## **URL: **
-* **Description**: _To register new group into the database._
+* **Description**: __
 * **Method**: _POST_
 * **URL Params**: _None_
 * **Data Params**: _username_ , _userId_ , _groupName_
