@@ -2,6 +2,7 @@
 1. [Groups API](#groups)
 2. [User API](#users)
 
+# Groups API
 ## register group 
 ### Description
 To register new group into the database.
@@ -96,3 +97,5 @@ Example:
 <pre>
 {"error":false,"message":[{"_id":"5a08ceb6f9f91422b854b0cf","groupName":"TeamWork!","message":"hi","fromUserId":"5a04b06997749137b491e194","fromUser":"manisha","timestamp":1510526646}]}
 </pre>
+
+# User API
