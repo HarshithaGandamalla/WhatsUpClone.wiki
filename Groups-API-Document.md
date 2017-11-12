@@ -1,4 +1,8 @@
-# register group 
+# Content
+1. [Groups API](#groups)
+2. [User API](#users)
+
+## register group 
 ### Description
 To register new group into the database.
 ### Endpoint
@@ -50,7 +54,7 @@ Example:
 {"error":false,"message":{"_id":"5a04b09c97749137b491e196","username":"manisha","userId":"5a04b06997749137b491e194","groupsArray":["Software Engineering","Holiday Plans!","TeamWork!"]}}
 </pre>
 
-# get group messages
+## get group messages
 
 ### Description
 Fetches messages of group selected.
