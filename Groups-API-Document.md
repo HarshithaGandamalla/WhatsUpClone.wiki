@@ -221,11 +221,13 @@ POST
 </tr>
 </tbody>
 </table>
+
 ### Request
 Example
 <pre>
 {"username":"JohnDoe","email":"jon@gmail.com","password":"jonxx"}
 </pre>
+
 ### Response 
 Example:
 <pre>
@@ -258,11 +260,13 @@ POST
 </tr>
 </tbody>
 </table>
-#### Request
+
+### Request
 <pre>
 {"username":"emilyRivers"}
 </pre>
-#### Response 
+
+### Response 
 <pre>
 {"error":false}
 </pre>
