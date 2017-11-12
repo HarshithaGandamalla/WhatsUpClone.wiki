@@ -177,12 +177,10 @@ POST
 </tbody>
 </table>
 ### Request
-Example:
 <pre>
 {"username":"manisha","password":"manisha"}
 </pre>
 ### Response 
-Example:
 <pre>
 {"error":false,"userId":"5a04b06997749137b491e194","message":"User logged in."}
 </pre>
@@ -224,7 +222,7 @@ POST
 </tbody>
 </table>
 ### Request
-Example:
+Example
 <pre>
 {"username":"JohnDoe","email":"jon@gmail.com","password":"jonxx"}
 </pre>
@@ -260,13 +258,11 @@ POST
 </tr>
 </tbody>
 </table>
-### Request
-Example:
+#### Request
 <pre>
 {"username":"emilyRivers"}
 </pre>
-### Response 
-Example:
+#### Response 
 <pre>
 {"error":false}
 </pre>
