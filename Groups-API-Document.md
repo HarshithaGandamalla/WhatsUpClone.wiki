@@ -99,3 +99,67 @@ Example:
 </pre>
 
 # User API
+## get messages of selected user 
+### Description
+Fetches messages of user selected.
+### Endpoint
+<pre>
+/getMessages
+</pre>
+### Method
+<pre>
+POST
+</pre>
+#### Fields
+<table>
+<thead>
+<tr>
+<td> Key </td>
+<td> Description </td>
+<td> Required </td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> userId </td>
+<td> Unique Id of client</td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> toUserId </td>
+<td> User Id of selected user in the chat list </td>
+<td> Yes </td>
+</tr>
+</tbody>
+</table>
+
+### Request
+Example:
+<pre>
+{"userId":"5a04b06997749137b491e194","toUserId":"5a04b05097749137b491e193"}
+</pre>
+### Response 
+Example:
+<pre>
+{"error":false,"message":[{"_id":"5a05047cd48e850ee0a384a4","fromUserId":"5a04b06997749137b491e194","message":":smile:","toUserId":"5a04b05097749137b491e193","fromSocketId":null,"timestamp":1510278268},{"_id":"5a08b84d2c7de2301c0fff26","fromUserId":"5a04b06997749137b491e194","message":"hi","toUserId":"5a04b05097749137b491e193","fromSocketId":null,"timestamp":1510520909},{"_id":"5a08b8982c7de2301c0fff27","fromUserId":"5a04b06997749137b491e194","message":"Whats up?","toUserId":"5a04b05097749137b491e193","fromSocketId":null,"timestamp":1510520984}]}
+</pre>
+
+## **URL: /userSessionCheck**
+* **Description**: _To check if username is online or offline._
+* **Method**: _POST_
+* **URL Params**: _None_
+* **Sample request body**: _{ "userId" : "59fbd21d034f29380cf0024a" }_
+* **Sample response body**: _{"error" : "false" "username" : "Dimpu", "message" : "User logged in"}_
+
+## **URL: /getMessages**
+* **Description**: _To get messages from userId to toUserId_
+* **Method**: _POST_
+* **URL Params**: _None_
+* **Sample request body**: _{ "userId" : "59fbd21d034f29380cf0024a", "toUserId" : "59fbd21d034f29380cf0024a"}_
+* **Sample response body**: 
+_{ 
+"error" : "false",
+"message": {}
+}_
+
+
