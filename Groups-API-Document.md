@@ -1,7 +1,7 @@
 Endpoint
 <code>/registerGroup</code>
 Method
-<code>POST</code>
+<code>    POST    </code>
 Fields
 
 
