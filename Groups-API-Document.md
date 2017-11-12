@@ -176,6 +176,7 @@ POST
 </tr>
 </tbody>
 </table>
+
 ### Request
 <pre>
 {"username":"manisha","password":"manisha"}
