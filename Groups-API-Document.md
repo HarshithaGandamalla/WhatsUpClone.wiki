@@ -7,6 +7,10 @@
 * **Sample request body**: _{ "username" : "Dimpu",userId:"59fbd1ed034f29380cf00249",groupName:"SE Project"}_
 * **Sample response body**: _{"error" : "true", message: result}_
 
+<code>
+Code goes here
+</code>
+
 ## **URL: /getGroupMessages**
 * **Description**: _To fetch messages of a group._
 * **Method**: _POST_
