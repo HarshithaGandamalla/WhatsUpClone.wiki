@@ -1,10 +1,3 @@
-Endpoint
-<code>/registerGroup</code>
-Method
-<code>    POST    </code>
-Fields
-
-
 ## **URL: **
 * **Description**: _To register new group into the database._
 * **Method**: _POST_
@@ -12,10 +5,6 @@ Fields
 * **Data Params**: _username_ , _userId_ , _groupName_
 * **Sample request body**: _{ "username" : "Dimpu",userId:"59fbd1ed034f29380cf00249",groupName:"SE Project"}_
 * **Sample response body**: _{"error" : "true", message: result}_
-
-<code>
-Code goes here
-</code>
 
 ## **URL: /getGroupMessages**
 * **Description**: _To fetch messages of a group._
