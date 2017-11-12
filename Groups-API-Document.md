@@ -1,5 +1,11 @@
+Endpoint
+<code>/registerGroup</code>
+Method
+<code>POST</code>
+Fields
 
-## **URL: /registerGroup**
+
+## **URL: **
 * **Description**: _To register new group into the database._
 * **Method**: _POST_
 * **URL Params**: _None_
