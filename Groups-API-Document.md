@@ -38,9 +38,17 @@ POST
 </tbody>
 </table>
 
+### Request
+Example:
+<pre>
+{"username":"manisha","userId":"5a04b06997749137b491e194","groupName":"TeamWork!"}
+</pre>
+### Response
+Example:
+<pre>
+{"error":false,"message":{"_id":"5a04b09c97749137b491e196","username":"manisha","userId":"5a04b06997749137b491e194","groupsArray":["Software Engineering","Holiday Plans!","TeamWork!"]}}
+</pre>
 
-* **Sample request body**: _{ "username" : "Dimpu",userId:"59fbd1ed034f29380cf00249",groupName:"SE Project"}_
-* **Sample response body**: _{"error" : "true", message: result}_
 
 ## **URL: /getGroupMessages**
 * **Description**: _To fetch messages of a group._
