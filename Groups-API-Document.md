@@ -1,15 +1,44 @@
 # Groups API
-### Endpoint
+### Description
 To register new group into the database.
+### Endpoint
 <pre>
 /registerGroup
 </pre>
+### Method
+<pre>
+POST
+</pre>
+#### Fields
 
-## **URL: **
-* **Description**: __
-* **Method**: _POST_
-* **URL Params**: _None_
-* **Data Params**: _username_ , _userId_ , _groupName_
+<table>
+<thead>
+<tr>
+<td> Key </td>
+<td> Description </td>
+<td> Required </td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> username </td>
+<td> User name of group creator </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> userId </td>
+<td> Unique Id of user </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> groupName </td>
+<td> The name of the group being created </td>
+<td> Yes </td>
+</tr>
+</tbody>
+</table>
+
+
 * **Sample request body**: _{ "username" : "Dimpu",userId:"59fbd1ed034f29380cf00249",groupName:"SE Project"}_
 * **Sample response body**: _{"error" : "true", message: result}_
 
