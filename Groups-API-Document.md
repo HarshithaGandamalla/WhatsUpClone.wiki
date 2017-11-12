@@ -44,6 +44,7 @@ Example:
 {"username":"manisha","userId":"5a04b06997749137b491e194","groupName":"TeamWork!"}
 </pre>
 ### Response
+####Description: Adds the group name into the groups array of the user creating the group and returns the result.
 Example:
 <pre>
 {"error":false,"message":{"_id":"5a04b09c97749137b491e196","username":"manisha","userId":"5a04b06997749137b491e194","groupsArray":["Software Engineering","Holiday Plans!","TeamWork!"]}}
