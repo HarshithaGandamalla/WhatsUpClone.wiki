@@ -1,6 +1,6 @@
 # Content
-1. [Groups API](#groups)
-2. [User API](#users)
+1. [Groups API](#groups-api)
+2. [User API](#user-api)
 
 # Groups API
 ## register group 
