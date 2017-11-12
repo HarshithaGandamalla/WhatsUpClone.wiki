@@ -90,5 +90,5 @@ Example:
 Description: Fetches the messages of given group from database.
 Example:
 <pre>
- {"error":false,"message":[{"_id":"5a08ceb6f9f91422b854b0cf","groupName":"TeamWork!","message":"hi","fromUserId":"5a04b06997749137b491e194","fromUser":"manisha","timestamp":1510526646}]}
+{"error":false,"message":[{"_id":"5a08ceb6f9f91422b854b0cf","groupName":"TeamWork!","message":"hi","fromUserId":"5a04b06997749137b491e194","fromUser":"manisha","timestamp":1510526646}]}
 </pre>
