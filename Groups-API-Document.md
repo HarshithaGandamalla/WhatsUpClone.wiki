@@ -144,22 +144,129 @@ Example:
 {"error":false,"message":[{"_id":"5a05047cd48e850ee0a384a4","fromUserId":"5a04b06997749137b491e194","message":":smile:","toUserId":"5a04b05097749137b491e193","fromSocketId":null,"timestamp":1510278268},{"_id":"5a08b84d2c7de2301c0fff26","fromUserId":"5a04b06997749137b491e194","message":"hi","toUserId":"5a04b05097749137b491e193","fromSocketId":null,"timestamp":1510520909},{"_id":"5a08b8982c7de2301c0fff27","fromUserId":"5a04b06997749137b491e194","message":"Whats up?","toUserId":"5a04b05097749137b491e193","fromSocketId":null,"timestamp":1510520984}]}
 </pre>
 
-## **URL: /userSessionCheck**
-* **Description**: _To check if username is online or offline._
-* **Method**: _POST_
-* **URL Params**: _None_
-* **Sample request body**: _{ "userId" : "59fbd21d034f29380cf0024a" }_
-* **Sample response body**: _{"error" : "false" "username" : "Dimpu", "message" : "User logged in"}_
 
-## **URL: /getMessages**
-* **Description**: _To get messages from userId to toUserId_
-* **Method**: _POST_
-* **URL Params**: _None_
-* **Sample request body**: _{ "userId" : "59fbd21d034f29380cf0024a", "toUserId" : "59fbd21d034f29380cf0024a"}_
-* **Sample response body**: 
-_{ 
-"error" : "false",
-"message": {}
-}_
+## login
+### Endpoint
+<pre>
+/login
+</pre>
+### Method
+<pre>
+POST
+</pre>
+#### Fields
+<table>
+<thead>
+<tr>
+<td> Key </td>
+<td> Description </td>
+<td> Required </td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> username </td>
+<td> User name with which is client is registered. </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> password </td>
+<td> Password of the client entered during registration. </td>
+<td> Yes </td>
+</tr>
+</tbody>
+</table>
+### Request
+Example:
+<pre>
+{"username":"manisha","password":"manisha"}
+</pre>
+### Response 
+Example:
+<pre>
+{"error":false,"userId":"5a04b06997749137b491e194","message":"User logged in."}
+</pre>
 
+## Register User
+### Endpoint
+<pre>
+/registerUser
+</pre>
+### Method
+<pre>
+POST
+</pre>
+#### Fields
+<table>
+<thead>
+<tr>
+<td> Key </td>
+<td> Description </td>
+<td> Required </td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> username </td>
+<td> User name of the client registering </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> email </td>
+<td> email Id of the client </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> password </td>
+<td> Password of the client </td>
+<td> Yes </td>
+</tr>
+</tbody>
+</table>
+### Request
+Example:
+<pre>
+{"username":"JohnDoe","email":"jon@gmail.com","password":"jonxx"}
+</pre>
+### Response 
+Example:
+<pre>
+{"error":false,"userId":"5a08d574f9f91422b854b0d0","message":"User registration successful."}
+</pre>
 
+## Duplicate user name check.
+### Endpoint
+<pre>
+/usernameCheck
+</pre>
+### Method
+<pre>
+POST
+</pre>
+#### Fields
+<table>
+<thead>
+<tr>
+<td> Key </td>
+<td> Description </td>
+<td> Required </td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> username </td>
+<td> User name of the client registering </td>
+<td> Yes </td>
+</tr>
+</tbody>
+</table>
+### Request
+Example:
+<pre>
+{"username":"emilyRivers"}
+</pre>
+### Response 
+Example:
+<pre>
+{"error":false}
+</pre>
