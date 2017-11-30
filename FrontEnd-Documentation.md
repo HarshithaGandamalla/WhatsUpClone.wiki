@@ -41,7 +41,7 @@ After logging in, the user can see all his friends who are currently online by l
 
 User can send messages to his friends or receive messages from his friends in the home page. The user can send a message by selecting the friend of his choice who are either online or offline. In order to enhance user experience, the user can use the elastic search functionality to find his friends by simply clicking on the search tab and typing the name of his recipient. After selecting the recipient, the user can send a message to the recipient by entering his message on the chat footer. After entering his message, the user can click on the send button to send the message
 
-https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Send%20Message.gif
+![Send_MSG](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Send%20Message.gif)
 
 
 ### 3) Updating Status: 
