@@ -422,3 +422,53 @@ Example:
 <pre>
 {"error":false}
 </pre>
+
+## Update User Status.
+### Endpoint
+<pre>
+/updateStatus
+</pre>
+### Method
+<pre>
+POST
+</pre>
+#### Fields
+<table>
+<thead>
+<tr>
+<td> Key </td>
+<td> Description </td>
+<td> Required </td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> username </td>
+<td> User Name of the client registering </td>
+<td> No </td>
+</tr>
+<tr>
+<td> userid </td>
+<td> User ID of the client registering </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> status </td>
+<td> Status of the client registering </td>
+<td> Yes </td>
+</tr>
+</tbody>
+</table>
+
+### Request
+Example:
+<pre>
+{"userId":"5a04b06997749137b491e194",
+"status":"Hey There, This is my new Status"}
+</pre>
+
+### Response 
+Example:
+<pre>
+{"error":false,"userId":"5a04b06997749137b491e194","message":"User status changed successfully"}
+</pre>
