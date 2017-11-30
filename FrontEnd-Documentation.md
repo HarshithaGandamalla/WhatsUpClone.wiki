@@ -10,13 +10,13 @@ In order to create an account for using the instant-messaging services, the user
 
 * Email: The user needs to enter his email id to register for this service. 
 
-After entering these details, user needs to click on the register account page and if the account creation is successful, the user is taken to his unique homepage. If the account creation is unsuccessful, an appropriate alert is popped up to inform the user about the error. 
+After entering these details, the user needs to click on the register account page and if the account creation is successful, the user is taken to his unique homepage. If the account creation is unsuccessful, an appropriate alert is popped up to inform the user about the error. 
 
 ![Account Creation](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Account%20Creation.gif)
 
 ### 2) Login to your account
 
-After Creating an account, the user can log in to his account any time by entering the following credentials in the login page.
+After Creating an account, the user can log in to his account anytime by entering the following credentials in the login page.
 
 * Username: The username which is entered by the user during the registration step.
 
@@ -39,14 +39,14 @@ After logging in, the user can see all his friends who are currently online by l
 
 ### 2) Send and Receive messages: 
 
-User can send messages to his friends or receive messages from his friends in the home page. The user can send a message by selecting the friend of his choice who are either online or offline. In order to enhance the user experience, the user can use the elastic search functionality to find his friends by simply clicking on the search tab and typing the name of his recipient. After selecting the recipient, the user can send a message to the recipient by entering his message on the chat footer. After entering his message, the user can click on the send button to send the message
+User can send messages to his friends or receive messages from his friends in the home page. The user can send a message by selecting the friend of his choice who are either online or offline. In order to enhance the user experience, the user can use the elastic search functionality to find his friends. He/She can achieve this by simply clicking on the search tab and typing the name of his recipient. After selecting the recipient, the user can send a message to the recipient by entering his/her message on the chat footer. After entering his message, the user can click on the send button to send the message. All the messages user sent is on the right side with green border whereas all the messages user receive is on the left side with yellow border. 
 
 ![Send_MSG](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Send%20Message.gif)
 
 
 ### 3) Updating Status
 
-User can update his status by clicking on the update status button on the top left-hand side. After clicking on this button, the user can enter his new status in the text box and then click on the update status button below. If he is successful, the user is alerted with an alert saying 'status updated successfully.'
+User can update his status by clicking on the update status button on the top left-hand side. After clicking on this button, the user can enter his new status in the text box and then click on the update status button below. If he is successful, the user is automatically alerted with an alert saying 'status updated successfully.'
 
 ![Status Update](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Status%20Update.gif)
 
@@ -70,7 +70,7 @@ The user can delete users from the group in the similar way he/she added the use
 
 ### 6) Send and receive messages in the Group
 
-After creating, adding and deleting the members in the group, memebers in the group can send and receive the messages in the group among themselves. Whenever the user sends a message in the group once, all the members in the group can read this message and can reply to this message by clicking on the group's name in the online tab
+After creating, adding and deleting the members in the group, members of the group can send and receive the messages in the group among themselves. Whenever the user sends a message in the group once, all the members of the group can read this message and can reply to this message by clicking on the group's name in the online tab
 
 ![SendMessages1](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Send%20message%20in%20a%20group.gif) 
 
