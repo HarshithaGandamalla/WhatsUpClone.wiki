@@ -143,15 +143,107 @@ POST
 ### Request
 Example:
 <pre>
-{"groupName":"TeamWork!"}
+{"groupName":"Holiday Plans!","username":"dimpu","userId":"5a1f0b80dd889909ccb548a6"}
 </pre>
 ### Response
-Description: Fetches the messages of given group from database.
+Description: Removes user from group.
 Example:
 <pre>
-{"error":false,"message":[{"_id":"5a08ceb6f9f91422b854b0cf","groupName":"TeamWork!","message":"hi","fromUserId":"5a04b06997749137b491e194","fromUser":"manisha","timestamp":1510526646}]}
+ {"lastErrorObject":{"updatedExisting":true,"n":1},"value":{"_id":"5a1f3425e2782915c402016b","username":"dimpu","userId":"5a1f0b80dd889909ccb548a6","groupsArray":["SE","SE2"]},"ok":1}
 </pre>
 
+
+
+## Add users to group
+
+### Description
+Registering users to a group.
+### Endpoint
+<pre>
+/addGroupUsers
+</pre>
+### Method
+<pre>
+POST
+</pre>
+
+#### Fields
+<table>
+<thead>
+<tr>
+<td> Key </td>
+<td> Description </td>
+<td> Required </td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> groupName </td>
+<td> The name of the group user is being removed from. </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> userarray </td>
+<td> Array of users to be added to group. </td>
+<td> Yes </td>
+</tr>
+</tbody>
+</table>
+
+### Request
+Example:
+<pre>
+ [{"username":"dimpu","userId":"5a1f0b80dd889909ccb548a6"}]
+</pre>
+### Response
+Description: Adds the user to the group and returns the result.
+Example:
+<pre>
+ {"_id":"5a1f4a4fcba9ae0d6cced10b","userIdArray":[{"username":"becky","userId":"5a1f0baddd889909ccb548a7"},{"username":"manisha","userId":"5a1f0bd3dd889909ccb548a8"},{"username":"john","userId":"5a1f45c016e645233400516b"},{"username":"ajantha","userId":"5a1f0b46dd889909ccb548a5"},{"username":"dimpu","userId":"5a1f0b80dd889909ccb548a6"}],"groupName":"Holiday Plans!"}
+</pre>
+
+
+## Fetch members registered to a group.
+
+### Description
+Gets members of a group.
+### Endpoint
+<pre>
+/fetchMembers
+</pre>
+### Method
+<pre>
+POST
+</pre>
+#### Fields
+<table>
+<thead>
+<tr>
+<td> Key </td>
+<td> Description </td>
+<td> Required </td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> groupName </td>
+<td> The group name for which users are being fetched. </td>
+<td> Yes </td>
+</tr>
+</tbody>
+</table>
+
+### Request
+Example:
+<pre>
+ {"groupName":"Holiday Plans!"}
+</pre>
+### Response
+Description: Fetches users from group.
+Example:
+<pre>
+ [{"_id":"5a1f4a4fcba9ae0d6cced10b","userIdArray":[{"username":"becky","userId":"5a1f0baddd889909ccb548a7"},{"username":"manisha","userId":"5a1f0bd3dd889909ccb548a8"},{"username":"john","userId":"5a1f45c016e645233400516b"},{"username":"ajantha","userId":"5a1f0b46dd889909ccb548a5"}],"groupName":"Holiday Plans!"}]
+</pre>
 
 # User API
 ## get messages of selected user 
