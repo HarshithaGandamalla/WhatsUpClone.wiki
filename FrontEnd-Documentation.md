@@ -24,7 +24,29 @@ After Creating an account, the user can login to his account any time by enterin
 
 Note that it is not mandatory for the user to enter his email. He/She can either enter the email it or not during the login process. 
 
-After entering these credentials, the user needs to click on the login button at the bottom. If the login is successful, the user is redirected to the home page. If the details he/she entered is incorrect, he will be notified by an appropriate alert. 
+After entering these credentials, the user needs to click on the login button at the bottom. If the login is successful, the user is redirected to the homepage. If the details he/she entered is incorrect, he will be notified by an appropriate alert. 
 
 ![Login](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Login.gif)
+
+## Home Page
+
+### 1) Online and Offline
+
+After logging in, the user can see all his friends who are currently online by looking at the list of users under the online tab. The user can also see the offline users by clicking on the offline tab.
+
+![Online&Offline](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Online%20and%20Offline.gif)
+
+
+### 2) Send and Receive messages: 
+
+User can send messages to his friends or receive messages from his friends in the home page. The user can send a message by selecting the friend of his choice who are either online or offline. In order to enhance user experience, the user can use the elastic search functionality to find his friends by simply clicking on the search tab and typing the name of his recipient. After selecting the recipient, the user can send a message to the recipient by entering his message on the chat footer. After entering his message, the user can click on the send button to send the message
+
+https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Send%20Message.gif
+
+
+### 3) Updating Status: 
+
+User can update his status by clicking on the update status button on the top left hand side. After clicking on this button, the user can enter his new status in the text box and then click on the update status button below. If he is successful, the user is alerted with an alert saying 'status updated successfully.'
+
+![Status Update](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Status%20Update.gif)
 
