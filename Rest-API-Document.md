@@ -98,6 +98,51 @@ Example:
 {"error":false,"message":[{"_id":"5a08ceb6f9f91422b854b0cf","groupName":"TeamWork!","message":"hi","fromUserId":"5a04b06997749137b491e194","fromUser":"manisha","timestamp":1510526646}]}
 </pre>
 
+
+## get group messages
+
+### Description
+Fetches messages of group selected.
+### Endpoint
+<pre>
+/getGroupMessages
+</pre>
+### Method
+<pre>
+POST
+</pre>
+
+#### Fields
+<table>
+<thead>
+<tr>
+<td> Key </td>
+<td> Description </td>
+<td> Required </td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> groupName </td>
+<td> The name of the group selected by user </td>
+<td> Yes </td>
+</tr>
+</tbody>
+</table>
+
+### Request
+Example:
+<pre>
+{"groupName":"TeamWork!"}
+</pre>
+### Response
+Description: Fetches the messages of given group from database.
+Example:
+<pre>
+{"error":false,"message":[{"_id":"5a08ceb6f9f91422b854b0cf","groupName":"TeamWork!","message":"hi","fromUserId":"5a04b06997749137b491e194","fromUser":"manisha","timestamp":1510526646}]}
+</pre>
+
+
 # User API
 ## get messages of selected user 
 ### Description
