@@ -99,13 +99,13 @@ Example:
 </pre>
 
 
-## get group messages
+## remove group from user group array in database.
 
 ### Description
-Fetches messages of group selected.
+Unregisters user from group.
 ### Endpoint
 <pre>
-/getGroupMessages
+/deregisterGroup
 </pre>
 ### Method
 <pre>
@@ -124,7 +124,17 @@ POST
 <tbody>
 <tr>
 <td> groupName </td>
-<td> The name of the group selected by user </td>
+<td> The name of the group user is being removed from. </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> username </td>
+<td> The name of the user. </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> userId </td>
+<td> The Id of the user. </td>
 <td> Yes </td>
 </tr>
 </tbody>
