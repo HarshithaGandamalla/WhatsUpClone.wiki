@@ -14,13 +14,13 @@ After entering these details, the user needs to click on the register account pa
 
 ### Expected Outputs:
 
-**1. Redirection to Home Page** This implies that the user has successfully created an account and his credentials are successfully stored in the database. 
+**1. Redirection to Home Page:** This implies that the user has successfully created an account and his credentials are successfully stored in the database. 
 
-**2. Username can't be empty for registration** This implies that the user tried to register for an account without entering a username.
+**2. Username can't be empty for registration:** This implies that the user tried to register for an account without entering a username.
  
-**3. Password can't be empty for registration** This implies that the user tried to register for an account without entering a password.
+**3. Password can't be empty for registration:** This implies that the user tried to register for an account without entering a password.
 
-**4. Email can't be empty for registration** This implies that the user tried to register for an account without entering an e-mail id.
+**4. Email can't be empty for registration:** This implies that the user tried to register for an account without entering an e-mail id.
 
 ![Account Creation](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Account%20Creation.gif)
 
@@ -41,15 +41,15 @@ After entering these credentials, the user needs to click on the login button at
 
 ### Expected Outputs:
 
-**1. Redirection to Home Page** This implies that the user has successfully logged in and his Online tag in the database is set to 'Y' which indicates the online users. 
+**1. Redirection to Home Page:** This implies that the user has successfully logged in and his Online tag in the database is set to 'Y' which indicates the online users. 
 
-**2. Username can't be empty.** This implies that the user tried to log into the account without entering a username.
+**2. Username can't be empty.:** This implies that the user tried to log into the account without entering a username.
  
-**3. Password can't be empty.** This implies that the user tried to log into the account without entering a password.
+**3. Password can't be empty.:** This implies that the user tried to log into the account without entering a password.
 
-**4. Invalid Credentials** This implies that the user tried to log into the account with either a wrong username or a wrong password.
+**4. Invalid Credentials:** This implies that the user tried to log into the account with either a wrong username or a wrong password.
 
-**5. User not found ,please register** This implies that the user tried to log into the account with a userid which is not in the database i.e. there is no account registered with that particular username.
+**5. User not found ,please register:** This implies that the user tried to log into the account with a userid which is not in the database i.e. there is no account registered with that particular username.
 
 ## Home Page
 
