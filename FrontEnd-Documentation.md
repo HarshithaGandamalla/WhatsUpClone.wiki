@@ -1,6 +1,6 @@
 ##  Login and Registration Page
 
-### 1)  Account Registration
+### 1) Account Registration
 
 In order to create an account for using the instant-messaging services, the user needs to input the following details in the login page:
 
@@ -12,7 +12,18 @@ In order to create an account for using the instant-messaging services, the user
 
 After entering these details, the user needs to click on the register account page and if the account creation is successful, the user is taken to his unique homepage. If the account creation is unsuccessful, an appropriate alert is popped up to inform the user about the error. 
 
+### Expected Outputs:
+
+****1. Redirection to Home Page: This implies that the user has successfully created an account and his credentials are successfully stored in the database. 
+
+****2. Username can't be empty for registration: This implies that the user tried to register for an account without entering a username.
+ 
+****3. Password can't be empty for registration: This implies that the user tried to register for an account without entering a password.
+
+****4. Email can't be empty for registration: This implies that the user tried to register for an account without entering an e-mail id.
+
 ![Account Creation](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Account%20Creation.gif)
+
 
 ### 2) Login to your account
 
@@ -27,6 +38,18 @@ Note that it is not mandatory for the user to enter his email. He/She can either
 After entering these credentials, the user needs to click on the login button at the bottom. If the login is successful, the user is redirected to the homepage. If the details he/she entered is incorrect, he will be notified by an appropriate alert. 
 
 ![Login](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Login.gif)
+
+### Expected Outputs:
+
+****1. Redirection to Home Page: This implies that the user has successfully logged in and his Online tag in the database is set to 'Y' which indicates the online users. 
+
+****2. `Username can't be empty.: This implies that the user tried to log into the account without entering a username.
+ 
+****3. Password can't be empty.: This implies that the user tried to log into the account without entering a password.
+
+****4. Invalid Credentials: This implies that the user tried to log into the account with either a wrong username or a wrong password.
+
+****5. User not found ,please register: This implies that the user tried to log into the account with a userid which is not in the database i.e. there is no account registered with that particular username.
 
 ## Home Page
 
