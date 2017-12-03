@@ -4,7 +4,7 @@ A clone of the Whatsapp messenger developed using NodeJS, Angular and MongoDB.
 
 Please refer to readme.md for installation instructions
 
-# # Technology Involved:
+## Technology Involved:
 * Angular 4
 * Materialize CSS
 * Type Script
