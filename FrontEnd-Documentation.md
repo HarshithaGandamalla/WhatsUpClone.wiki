@@ -55,14 +55,14 @@ After entering these credentials, the user needs to click on the <kbd>login</kbd
 
 ### 1) Online and Offline
 
-After logging in, the user can see all his friends who are currently online by looking at the list of users under the online tab. The user can also see the offline users by clicking on the Offline tab.
+After logging in, the user can see all his friends who are currently online by looking at the list of users under the <kbd>online</kbd> tab. The user can also see the offline users by clicking on the <kbd>Offline</kbd> tab.
 
 ![Online&Offline](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Online%20and%20Offline.gif)
 
 
 ### 2) Send and Receive messages: 
 
-User can send messages to his friends or receive messages from his friends in the home page. The user can send a message by selecting the friend of his choice who are either online or offline. In order to enhance the user experience, the user can use the elastic search functionality to find his friends. He/She can achieve this by simply clicking on the search tab and typing the name of his recipient. After selecting the recipient, the user can send a message to the recipient by entering his/her message on the chat footer. After entering his message, the user can click on the send button to send the message. All the messages user sent is on the right side with green border whereas all the messages user receive is on the left side with yellow border. 
+User can send messages to his friends or receive messages from his friends in the home page. The user can send a message by selecting the friend of his choice who are either online or offline. In order to enhance the user experience, the user can use the elastic search functionality to find his friends. He/She can achieve this by simply clicking on the search tab and typing the name of his recipient. After selecting the recipient, the user can send a message to the recipient by entering his/her message on the chat footer. After entering his message, the user can click on the <kbd>send</kbd> button to send the message. All the messages user sent is on the right side with green border whereas all the messages user receive is on the left side with yellow border. 
 
 ![Send_MSG](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Send%20Message.gif)
 
@@ -93,7 +93,7 @@ The user can delete users from the group in the similar way he/she added the use
 
 ### 6) Send and receive messages in the Group
 
-After creating, adding and deleting the members in the group, members of the group can send and receive the messages in the group among themselves. Whenever the user sends a message in the group once, all the members of the group can read this message and can reply to this message by clicking on the group's name in the online tab
+After creating, adding and deleting the members in the group, members of the group can send and receive the messages in the group among themselves. Whenever the user sends a message in the group once, all the members of the group can read this message and can reply to this message by clicking on the <kbd>group's name</kbd> in the online tab
 
 ![SendMessages1](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Send%20message%20in%20a%20group.gif) 
 
