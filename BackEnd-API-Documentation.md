@@ -472,3 +472,53 @@ Example:
 <pre>
 {"error":false,"userId":"5a04b06997749137b491e194","message":"User status changed successfully"}
 </pre>
+
+## Change User Password.
+### Endpoint
+<pre>
+/changePassword
+</pre>
+### Method
+<pre>
+POST
+</pre>
+#### Fields
+<table>
+<thead>
+<tr>
+<td> Key </td>
+<td> Description </td>
+<td> Required </td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> username </td>
+<td> User Name of the client registering </td>
+<td> No </td>
+</tr>
+<tr>
+<td> userid </td>
+<td> User ID of the client registering </td>
+<td> Yes </td>
+</tr>
+<tr>
+<td> Password </td>
+<td> Password of the client registering </td>
+<td> Yes </td>
+</tr>
+</tbody>
+</table>
+
+### Request
+Example:
+<pre>
+{"userId":"5a04b06997749137b491e194",
+"password":"new_password"}
+</pre>
+
+### Response 
+Example:
+<pre>
+{"error":false,"userId":"5a04b06997749137b491e194","message":"Password changed successfully"}
+</pre>
