@@ -1,1 +1,5 @@
-[Home] (https://github.com/HarshithaGandamalla/WhatsUpClone/wiki)
+**Wiki**
+
+[Home](https://github.com/HarshithaGandamalla/WhatsUpClone/wiki)
+
+        
