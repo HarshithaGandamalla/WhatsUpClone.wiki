@@ -123,7 +123,7 @@ Note that it is not mandatory for the user to enter his email. He/She can either
 * Click on the <kbd> Change Password </kbd> at the top right of the screen. 
 * You'll get a text field where you can input your password.  
 * Input your text in the text box and click on <kbd> Change Password </kbd> at the bottom. 
-
+![Change Password](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/ChangePassword.gif)
 ### 10) View Your Profile
 * To view your username, profile picture, status and your email id, please click on the top left menu button, it'll direct the user to his/her profile page.
   
