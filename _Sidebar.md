@@ -25,6 +25,9 @@
     * [Add users to the group](https://github.com/HarshithaGandamalla/WhatsUpClone/wiki/FrontEnd-Documentation#4-add-users-to-the-group)
     * [Delete Users from the group](https://github.com/HarshithaGandamalla/WhatsUpClone/wiki/FrontEnd-Documentation#5-delete-users-from-the-group)
     * [Send and receive messages from the group](https://github.com/HarshithaGandamalla/WhatsUpClone/wiki/FrontEnd-Documentation#6-send-and-receive-messages-in-the-group)
+*  [Sprint1](https://github.com/HarshithaGandamalla/WhatsUpClone/wiki/Sprint-1)
+*  [Sprint2](https://github.com/HarshithaGandamalla/WhatsUpClone/wiki/Sprint-2)
+*  [Sprint3](https://github.com/HarshithaGandamalla/WhatsUpClone/wiki/Sprint-3)
     
 
 
