@@ -28,6 +28,7 @@
 *  [Sprint1](https://github.com/HarshithaGandamalla/WhatsUpClone/wiki/Sprint-1)
 *  [Sprint2](https://github.com/HarshithaGandamalla/WhatsUpClone/wiki/Sprint-2)
 *  [Sprint3](https://github.com/HarshithaGandamalla/WhatsUpClone/wiki/Sprint-3)
+*  [End to End Testing using Protractor](https://github.com/HarshithaGandamalla/WhatsUpClone/wiki/End-to-End-test-using-Protractor)
     
 
 
