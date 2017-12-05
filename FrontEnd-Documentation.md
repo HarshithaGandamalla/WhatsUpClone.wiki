@@ -10,7 +10,7 @@ In order to create an account for using the instant-messaging services, the user
 
 * Email: The user needs to enter his email id to register for this service. 
 
-After entering these details, the user needs to click <kbd> Creation Account </kbd> on the register account page and if the account creation is successful, the user is taken to his unique homepage. If the account creation is unsuccessful, an appropriate alert is popped up to inform the user about the error. 
+After entering these details, the user needs to click <kbd> Create Account </kbd> on the register account page and if the account creation is successful, the user is taken to his unique homepage. If the account creation is unsuccessful, an appropriate alert is popped up to inform the user about the error. 
 
 ### Expected Outputs:
 
@@ -35,7 +35,7 @@ After Creating an account, the user can log in to his account anytime by enterin
 
 Note that it is not mandatory for the user to enter his email. He/She can either enter the email it or not during the login process. 
 
-After entering these credentials, the user needs to click on the login button at the bottom. If the login is successful, the user is redirected to the homepage. If the details he/she entered is incorrect, he will be notified by an appropriate alert. 
+After entering these credentials, the user needs to click on the <kbd>login</kbd> button at the bottom. If the login is successful, the user is redirected to the homepage. If the details he/she entered is incorrect, he will be notified by an appropriate alert. 
 
 ![Login](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Login.gif)
 
@@ -69,25 +69,25 @@ User can send messages to his friends or receive messages from his friends in th
 
 ### 3) Updating Status
 
-User can update his status by clicking on the update status button on the top left-hand side. After clicking on this button, the user can enter his new status in the text box and then click on the update status button below. If he is successful, the user is automatically alerted with an alert saying 'status updated successfully.'
+User can update his status by clicking on the <kbd>Update Status</kbd> button on the top left-hand side. After clicking on this button, the user can enter his new status in the text box and then click on the update status button below. If he is successful, the user is automatically alerted with an alert saying 'status updated successfully.'
 
 ![Status Update](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Status%20Update.gif)
 
 ### Creating a Group
 
-One of the most important features of this application is the handling the ability the user to create groups. In order to create the group, the user needs to click the 'Create Group' button on the top left hand side. After clicking on this button, the user can enter the name of his group in the text box and then click on the create group button below. 
+One of the most important features of this application is the handling the ability the user to create groups. In order to create the group, the user needs to click the <kbd>Create Group</kbd> button on the top left hand side. After clicking on this button, the user can enter the name of his group in the text box and then click on the create group button below. 
 
 ![Group Creation](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Group%20Creation.gif)
 
 ### 4) Add users to the Group
 
-After creating the group, the user can add members to the group by clicking on the add button adjacent to the group's name in the Online tab. After clicking on the add button, the list of friends the user have is displayed and the user can simply add the users to the group by marking the checkbox adjacent to the desired user. 
+After creating the group, the user can add members to the group by clicking on the add button adjacent to the group's name in the Online tab. After clicking on the <kbd> add </kbd> button, the list of friends the user have is displayed and the user can simply add the users to the group by marking the checkbox adjacent to the desired user. 
 
 ![Add Users](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Add%20Users.gif)
 
 ### 5) Delete Users from the Group
 
-The user can delete users from the group in the similar way he/she added the users. The user can delete members from the group by clicking on the 'delete' button adjacent to the group's name in the Online tab. After clicking on the delete button, the list of friends in the group is displayed and the user can simply delete the users from the group by un-marking the checkbox adjacent to the desired user. 
+The user can delete users from the group in the similar way he/she added the users. The user can delete members from the group by clicking on the 'delete' button adjacent to the group's name in the Online tab. After clicking on the <kbd> delete </kbd> button, the list of friends in the group is displayed and the user can simply delete the users from the group by un-marking the checkbox adjacent to the desired user. 
 
 ![Delete Users from the group](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Delete%20users%20in%20a%20group.gif)
 
