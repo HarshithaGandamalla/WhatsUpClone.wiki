@@ -10,7 +10,7 @@ In order to create an account for using the instant-messaging services, the user
 
 * Email: The user needs to enter his email id to register for this service. 
 
-After entering these details, the user needs to click <kbd> SignUp </kbd> on the register account page and if the account creation is successful, the user is taken to his unique homepage. If the account creation is unsuccessful, an appropriate alert is popped up to inform the user about the error. 
+After entering these details, the user needs to click <kbd> Creation Account </kbd> on the register account page and if the account creation is successful, the user is taken to his unique homepage. If the account creation is unsuccessful, an appropriate alert is popped up to inform the user about the error. 
 
 ### Expected Outputs:
 
