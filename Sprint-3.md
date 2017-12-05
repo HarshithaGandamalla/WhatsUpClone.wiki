@@ -8,5 +8,5 @@
 
 * **Improved UI experience:** Messages sent and received by the users is now wrapped in dynamic growing text boxes with different color text boxes for sent and received messages.
 
-* **Unit testing for Back-end using Mocha:** (Please fill this out)
+* **Unit testing for Back-end using Mocha:** Back end tests are done using mocha and chai.
 
