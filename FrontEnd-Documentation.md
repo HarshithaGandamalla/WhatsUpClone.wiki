@@ -119,5 +119,8 @@ Note that it is not mandatory for the user to enter his email. He/She can either
 * Later Click on <kbd> Update Profile</kbd> to Update the Profile Picture
 * The Image is stored in AWS S3 cloud and retreived from there
 ![SendMessages1](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Send%20message%20in%20a%20group.gif) 
-### 9) LogOut
+### 9) View Your Profile
+* To view your username, profile picture, status and your email id, please click on the top left menu button, it'll direct the user to his/her profile page.  
+### 10) LogOut
 * Click on the <kbd> LogOut </kbd> at the top to LogOut from the Session. 
+
