@@ -118,6 +118,8 @@ Note that it is not mandatory for the user to enter his email. He/She can either
 * Click on the <kbd> Menu </kbd> at the top to open the profile of the User. 
 * Later Click on <kbd> Update Profile</kbd> to Update the Profile Picture
 * The Image is stored in AWS S3 cloud and retreived from there
+![Profile Pic1](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/picUpload.gif)
+![Profile Pic Upload2](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Uploadprofile2.gif)
 
 ### 9) Change Password
 * Click on the <kbd> Change Password </kbd> at the top right of the screen. 
@@ -126,7 +128,7 @@ Note that it is not mandatory for the user to enter his email. He/She can either
 ![Change Password](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/ChangePassword.gif)
 ### 10) View Your Profile
 * To view your username, profile picture, status and your email id, please click on the top left menu button, it'll direct the user to his/her profile page.
-  
+  ![Profile](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Profile.gif)
 ### 11) LogOut
 * Click on the <kbd> LogOut </kbd> at the top to LogOut from the Session. 
-
+![Logout](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/logout1.gif)
