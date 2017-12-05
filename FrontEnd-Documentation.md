@@ -35,7 +35,9 @@ After Creating an account, the user can log in to his account anytime by enterin
 
 Note that it is not mandatory for the user to enter his email. He/She can either enter the email it or not during the login process. 
 
-After entering these credentials, the user needs to click on the <kbd>login</kbd> button at the bottom. If the login is successful, the user is redirected to the homepage. If the details he/she entered is incorrect, he will be notified by an appropriate alert. 
+* After entering these credentials, the user needs to click on the <kbd>login</kbd> button at the bottom. 
+* If the login is successful, the user is redirected to the homepage. 
+* If the details he/she entered is incorrect, he will be notified by an appropriate alert. 
 
 ![Login](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Login.gif)
 
@@ -55,46 +57,67 @@ After entering these credentials, the user needs to click on the <kbd>login</kbd
 
 ### 1) Online and Offline
 
-After logging in, the user can see all his friends who are currently online by looking at the list of users under the <kbd>online</kbd> tab. The user can also see the offline users by clicking on the <kbd>Offline</kbd> tab.
+* After logging in, the user can see all his friends who are currently online by looking at the list of users under the <kbd>online</kbd> tab. 
+* The user can also see the offline users by clicking on the <kbd>Offline</kbd> tab.
 
 ![Online&Offline](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Online%20and%20Offline.gif)
 
 
 ### 2) Send and Receive messages: 
 
-User can send messages to his friends or receive messages from his friends in the home page. The user can send a message by selecting the friend of his choice who are either online or offline. In order to enhance the user experience, the user can use the elastic search functionality to find his friends. He/She can achieve this by simply clicking on the search tab and typing the name of his recipient. After selecting the recipient, the user can send a message to the recipient by entering his/her message on the chat footer. After entering his message, the user can click on the <kbd>send</kbd> button to send the message. All the messages user sent is on the right side with green border whereas all the messages user receive is on the left side with yellow border. 
+* User can send messages to his friends or receive messages from his friends on the home page. 
+* The user can send a message by selecting the friend who is either online or offline. 
+* In order to enhance the user experience, the user can use the elastic search functionality to find his friends. He/She can achieve this by simply clicking on the <kbd>search</kbd> tab and typing the name of his recipient. 
+* After selecting the recipient, the user can send a message to the recipient by entering his/her message in the chat footer. 
+* After entering his message, the user can click on the <kbd>send</kbd> button to send the message. 
+* All the messages user sent is on the right side with green border whereas all the messages user receive is on the left side with yellow border. 
 
 ![Send_MSG](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Send%20Message.gif)
 
 
 ### 3) Updating Status
 
-User can update his status by clicking on the <kbd>Update Status</kbd> button on the top left-hand side. After clicking on this button, the user can enter his new status in the text box and then click on the update status button below. If he is successful, the user is automatically alerted with an alert saying 'status updated successfully.'
+* User can update his status by clicking on the <kbd>Update Status</kbd> button on the top left-hand side. 
+* After clicking on this button, the user can enter his new status in the text box and then click on the <kbd>Update Status</kbd> button below. 
+* If he is successful, the user is automatically alerted with an alert saying 'status updated successfully.'
 
 ![Status Update](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Status%20Update.gif)
 
-### Creating a Group
+### 4) Creating a Group
 
-One of the most important features of this application is the handling the ability the user to create groups. In order to create the group, the user needs to click the <kbd>Create Group</kbd> button on the top left hand side. After clicking on this button, the user can enter the name of his group in the text box and then click on the create group button below. 
+* One of the most important features of this application is the handling the ability the user to create groups. 
+* In order to create the group, the user needs to click the <kbd>Create Group</kbd> button on the top left hand side.
+* After clicking on this button, the user can enter the name of his group in the text box and then click on the create group button below. 
 
 ![Group Creation](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Group%20Creation.gif)
 
-### 4) Add users to the Group
+### 5) Add users to the Group
 
-After creating the group, the user can add members to the group by clicking on the add button adjacent to the group's name in the Online tab. After clicking on the <kbd> add </kbd> button, the list of friends the user have is displayed and the user can simply add the users to the group by marking the checkbox adjacent to the desired user. 
+* After creating the group, the user can add members to the group by clicking on the add button adjacent to the group's name in the <kbd>Online </kbd>tab. 
+* After clicking on the <kbd> add </kbd> button, the list of friends the user have is displayed and the user can simply add the users to the group by marking the checkbox adjacent to the desired user. 
 
 ![Add Users](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Add%20Users.gif)
 
-### 5) Delete Users from the Group
+### 6) Delete Users from the Group
 
-The user can delete users from the group in the similar way he/she added the users. The user can delete members from the group by clicking on the 'delete' button adjacent to the group's name in the Online tab. After clicking on the <kbd> delete </kbd> button, the list of friends in the group is displayed and the user can simply delete the users from the group by un-marking the checkbox adjacent to the desired user. 
+* The user can delete users from the group in the similar way he/she added the users. 
+* The user can delete members from the group by clicking on the <kbd> delete </kbd> button adjacent to the group's name in the Online tab. 
+* After clicking on the <kbd> delete </kbd> button, the list of friends in the group is displayed and the user can simply delete the users from the group by un-marking the checkbox adjacent to the desired user. 
 
 ![Delete Users from the group](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Delete%20users%20in%20a%20group.gif)
 
-### 6) Send and receive messages in the Group
+### 7) Send and receive messages in the Group
 
-After creating, adding and deleting the members in the group, members of the group can send and receive the messages in the group among themselves. Whenever the user sends a message in the group once, all the members of the group can read this message and can reply to this message by clicking on the <kbd>group's name</kbd> in the online tab
+* After creating, adding and deleting the members in the group, members of the group can send and receive the messages in the group among themselves. 
+* Whenever the user sends a message in the group once, all the members of the group can read this message and can reply to this message by clicking on the <kbd>group's name</kbd> in the online tab
 
 ![SendMessages1](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Send%20message%20in%20a%20group.gif) 
 
 ![SendMessages2](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Send%20message%20in%20a%20group%202.gif)
+### 8) Update Profile Pic
+* Click on the <kbd> Menu </kbd> at the top to open the profile of the User. 
+* Later Click on <kbd> Update Profile</kbd> to Update the Profile Picture
+* The Image is stored in AWS S3 cloud and retreived from there
+![SendMessages1](https://github.com/HarshithaGandamalla/WhatsUpClone/blob/master/whatsappclone/gifs/Send%20message%20in%20a%20group.gif) 
+### 9) LogOut
+* Click on the <kbd> LogOut </kbd> at the top to LogOut from the Session. 
